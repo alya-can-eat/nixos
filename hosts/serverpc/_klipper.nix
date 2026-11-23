@@ -92,8 +92,8 @@
       serviceConfig.Type = "oneshot";
       script = ''
         install -D -m 0644 -o moonraker -g moonraker \
-          ${config.services.klipper.firmwares.fly_adxl345.package}/klipper.bin \
-          /data/moonraker/firmware/klipper_fly-adxl345.bin
+          ${config.services.klipper.firmwares.fly_adxl345.package}/klipper.uf2 \
+          /data/moonraker/firmware/fly-adxl345/klipper.uf2
       '';
     };
   };
