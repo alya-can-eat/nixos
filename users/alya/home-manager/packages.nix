@@ -41,7 +41,7 @@ in
       super-slicer
       mtkclient
       pandoc
-      zotero
+#      zotero
       (python3.withPackages (python-pkgs: with python-pkgs; [
         rich
         numpy

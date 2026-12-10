@@ -70,6 +70,7 @@
       "flathub:app/it.mijorus.whisper/x86_64/stable"
       "flathub:app/org.tenacityaudio.Tenacity/x86_64/stable"
       "flathub:app/org.thonny.Thonny/x86_64/stable"
+      "flathub:app/org.zotero.Zotero/x86_64/stable"
     ];
   };
 
