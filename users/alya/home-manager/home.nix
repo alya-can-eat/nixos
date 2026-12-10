@@ -39,15 +39,6 @@ in
     ./projectm.nix
   ];
 
-  ### rosepine fix ###
-  nixpkgs.overlays = [
-    (final: prev: {
-      rose-pine-gtk-theme =
-        nixpkgs2605.legacyPackages.${final.stdenv.hostPlatform.system}.rose-pine-gtk-theme;
-    })
-  ];
-  ### rosepine fix (end) ###
-
   home = {
     username = "alya";
     homeDirectory = "/home/alya";
@@ -91,7 +82,8 @@ in
     enable = true;
     theme = {
       name = "rose-pine";
-      package = pkgs.rose-pine-gtk-theme;
+      # package = pkgs.rose-pine-gtk-theme;
+      package = nixpkgs2605.legacyPackages.${pkgs.stdenv.hostPlatform.system}.rose-pine-gtk-theme;
     };
     iconTheme = {
       name = "Papirus-Dark";
