@@ -1,4 +1,4 @@
-{ config, pkgs, lib, ... }:
+{ config, pkgs, lib, nixpkgs2605, ... }:
 
 let
   ### force violet folders for papirus icon theme ###
@@ -43,7 +43,7 @@ in
   nixpkgs.overlays = [
     (final: prev: {
       rose-pine-gtk-theme =
-        inputs.nixpkgs2605.legacyPackages.${final.stdenv.hostPlatform.system}.rose-pine-gtk-theme;
+        nixpkgs2605.legacyPackages.${final.stdenv.hostPlatform.system}.rose-pine-gtk-theme;
     })
   ];
   ### rosepine fix (end) ###

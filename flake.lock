@@ -109,12 +109,29 @@
         "type": "github"
       }
     },
+    "nixpkgs2605": {
+      "locked": {
+        "lastModified": 1796799557,
+        "narHash": "sha256-rrW2cA6jM5VYd2NOOsqf+MhcY+SbEPWKqzGN5HQ7pIY=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "1a679097240bd2402722c2ee3340320ee9b770c5",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixos-26.05",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
     "root": {
       "inputs": {
         "declarative-flatpak": "declarative-flatpak",
         "home-manager": "home-manager",
         "impermanence": "impermanence",
         "nixpkgs": "nixpkgs",
+        "nixpkgs2605": "nixpkgs2605",
         "wl_shimeji": "wl_shimeji"
       }
     },
