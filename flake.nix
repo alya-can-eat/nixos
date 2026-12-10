@@ -8,6 +8,10 @@
 #      url = "github:nixos/nixpkgs?ref=nixos-unstable";
     };
 
+    nixpkgs2605 = {
+      url = "github:nixos/nixpkgs?ref=nixos-26.05";
+    };
+
     ### home-manager ###
     home-manager = {
       url = github:nix-community/home-manager/release-26.11; # stable channel

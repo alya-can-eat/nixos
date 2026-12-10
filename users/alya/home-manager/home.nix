@@ -39,6 +39,15 @@ in
     ./projectm.nix
   ];
 
+  ### rosepine fix ###
+  nixpkgs.overlays = [
+    (final: prev: {
+      rose-pine-gtk-theme =
+        inputs.nixpkgs2605.legacyPackages.${final.stdenv.hostPlatform.system}.rose-pine-gtk-theme;
+    })
+  ];
+  ### rosepine fix (end) ###
+
   home = {
     username = "alya";
     homeDirectory = "/home/alya";
