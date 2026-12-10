@@ -9,7 +9,6 @@
       GLaDOS_luks = {
         # device = "/dev/disk/by-uuid/358b9e84-52cb-403c-b903-06ca33e3e520"; # adjust UUID after partitioning!
         device = "/dev/disk/by-label/GLaDOS_luks"; # Make sure label is correct!
-        preLVM = true;
         allowDiscards = true;
       };
     };
