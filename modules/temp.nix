@@ -8,7 +8,9 @@
   ### - broken: gtk2 will be removed because because its final release 2.24.33 happened in December 2020.
   ### Packages using it should be migrated to gtk3 or gtk4 before NixOS 27.05.
   ### (https://github.com/NixOS/nixpkgs/issues/410814)
-  problems.handlers = {
-    "gtk+".broken = "warn";
+  nixpkgs.config = {
+    problems.handlers = {
+      "gtk+".broken = "warn";
+    };
   };
 }
