@@ -63,6 +63,7 @@
         ./modules/audio.nix
         ./modules/home-manager.nix
         ./modules/security.nix
+        ./modules/temp.nix
       ] ++ hostModules;
     };
   in {
