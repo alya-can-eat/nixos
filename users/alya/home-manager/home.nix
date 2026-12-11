@@ -55,6 +55,7 @@ in
     ];
     
     pointerCursor = {
+      enable = true;
       name = "phinger-cursors-dark-left";
       package = pkgs.phinger-cursors;
       size = 32;
