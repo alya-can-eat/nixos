@@ -14,8 +14,8 @@
       maxUploadSize = "100G";
       database.createLocally = true;
       config = {
-        adminuser = "admin";
-        adminpassFile = "/data/nextcloud/admin-secret.txt";
+#        adminuser = "admin";
+#        adminpassFile = "/data/nextcloud/admin-secret.txt";
         dbtype = "mysql";
         dbhost = "localhost";
         dbname = "nextcloud";
