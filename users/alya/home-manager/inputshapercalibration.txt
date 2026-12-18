@@ -1,0 +1,65 @@
+6:05 PM
+The SAVE_CONFIG command will update the printer config file
+with these parameters and restart the printer.
+6:05 PM
+Shaper calibration data written to /tmp/calibration_data_x_20261124_180329.csv file
+6:05 PM
+Recommended shaper_type_x = 2hump_ei, shaper_freq_x = 57.2 Hz
+6:05 PM
+To avoid too much smoothing with '3hump_ei', suggested max_accel <= 3400 mm/sec^2
+6:05 PM
+Fitted shaper '3hump_ei' frequency = 70.6 Hz (vibrations = 0.0%, smoothing ~= 0.178)
+6:05 PM
+To avoid too much smoothing with '2hump_ei', suggested max_accel <= 3500 mm/sec^2
+6:05 PM
+Fitted shaper '2hump_ei' frequency = 57.2 Hz (vibrations = 0.0%, smoothing ~= 0.173)
+6:05 PM
+To avoid too much smoothing with 'ei', suggested max_accel <= 6300 mm/sec^2
+6:05 PM
+Fitted shaper 'ei' frequency = 59.0 Hz (vibrations = 7.9%, smoothing ~= 0.095)
+6:05 PM
+To avoid too much smoothing with 'mzv', suggested max_accel <= 5400 mm/sec^2
+6:05 PM
+Fitted shaper 'mzv' frequency = 43.0 Hz (vibrations = 4.6%, smoothing ~= 0.110)
+6:05 PM
+To avoid too much smoothing with 'zv', suggested max_accel <= 20500 mm/sec^2
+6:05 PM
+Fitted shaper 'zv' frequency = 72.6 Hz (vibrations = 33.4%, smoothing ~= 0.036)
+6:05 PM
+Calculating the best input shaper parameters for x axis
+
+
+
+6:17 PM
+The SAVE_CONFIG command will update the printer config file
+with these parameters and restart the printer.
+6:17 PM
+Shaper calibration data written to /tmp/calibration_data_y_20261124_181507.csv file
+6:17 PM
+shaper_type_y:mzv shaper_freq_y:38.000 damping_ratio_y:0.100000
+6:17 PM
+shaper_type_x:2hump_ei shaper_freq_x:57.200 damping_ratio_x:0.100000
+6:17 PM
+Recommended shaper_type_y = mzv, shaper_freq_y = 38.0 Hz
+6:17 PM
+To avoid too much smoothing with '3hump_ei', suggested max_accel <= 3800 mm/sec^2
+6:17 PM
+Fitted shaper '3hump_ei' frequency = 74.6 Hz (vibrations = 0.0%, smoothing ~= 0.160)
+6:17 PM
+To avoid too much smoothing with '2hump_ei', suggested max_accel <= 3800 mm/sec^2
+6:17 PM
+Fitted shaper '2hump_ei' frequency = 60.0 Hz (vibrations = 0.0%, smoothing ~= 0.157)
+6:17 PM
+To avoid too much smoothing with 'ei', suggested max_accel <= 3900 mm/sec^2
+6:17 PM
+Fitted shaper 'ei' frequency = 46.4 Hz (vibrations = 0.0%, smoothing ~= 0.153)
+6:17 PM
+To avoid too much smoothing with 'mzv', suggested max_accel <= 4300 mm/sec^2
+6:17 PM
+Fitted shaper 'mzv' frequency = 38.0 Hz (vibrations = 0.1%, smoothing ~= 0.141)
+6:17 PM
+To avoid too much smoothing with 'zv', suggested max_accel <= 6200 mm/sec^2
+6:17 PM
+Fitted shaper 'zv' frequency = 39.8 Hz (vibrations = 4.2%, smoothing ~= 0.101)
+6:17 PM
+Calculating the best input shaper parameters for y axis
