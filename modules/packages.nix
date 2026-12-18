@@ -7,7 +7,6 @@ let
   compatPkgs = with pkgs; [
     wayland
     libx11
-    gtk2
     gtk3
     gtk4
     qt5.qtbase

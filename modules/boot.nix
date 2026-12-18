@@ -37,7 +37,6 @@ in
     initrd = {
       enable = true;
       systemd = {
-        enable = true;
         initrdBin = [ pkgs.coreutils ];
         services = {
           bootlogo = {

@@ -31,10 +31,11 @@
     usb-modeswitch.enable = true;
     logitech.wireless = {
       enable = true;
-      enableGraphical = true;
     };
     enableAllFirmware = true;
   };
 
   powerManagement.enable = true;
+
+  programs.solaar.enable = true; # this replaced hardware.logitech.wireless.enableGraphical
 }

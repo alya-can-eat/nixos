@@ -4,13 +4,17 @@
 
   inputs = {
     nixpkgs = {
-      url = "github:nixos/nixpkgs?ref=nixos-26.05";
+      url = "github:nixos/nixpkgs?ref=nixos-26.11";
 #      url = "github:nixos/nixpkgs?ref=nixos-unstable";
+    };
+
+    nixpkgs2605 = {
+      url = "github:nixos/nixpkgs?ref=nixos-26.05";
     };
 
     ### home-manager ###
     home-manager = {
-      url = github:nix-community/home-manager/release-26.05; # stable channel
+      url = github:nix-community/home-manager/release-26.11; # stable channel
 #      url = github:nix-community/home-manager/; # unstable channel
       inputs.nixpkgs.follows = "nixpkgs";
     };
@@ -59,6 +63,7 @@
         ./modules/audio.nix
         ./modules/home-manager.nix
         ./modules/security.nix
+        ./modules/temp.nix
       ] ++ hostModules;
     };
   in {

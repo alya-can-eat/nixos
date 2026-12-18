@@ -1,4 +1,4 @@
-{ config, pkgs, lib, ... }:
+{ config, pkgs, lib, nixpkgs2605, ... }:
 
 let
   ### force violet folders for papirus icon theme ###
@@ -55,6 +55,7 @@ in
     ];
     
     pointerCursor = {
+      enable = true;
       name = "phinger-cursors-dark-left";
       package = pkgs.phinger-cursors;
       size = 32;
@@ -82,7 +83,8 @@ in
     enable = true;
     theme = {
       name = "rose-pine";
-      package = pkgs.rose-pine-gtk-theme;
+      # package = pkgs.rose-pine-gtk-theme;
+      package = nixpkgs2605.legacyPackages.${pkgs.stdenv.hostPlatform.system}.rose-pine-gtk-theme;
     };
     iconTheme = {
       name = "Papirus-Dark";

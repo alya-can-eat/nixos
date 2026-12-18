@@ -6,7 +6,10 @@
   nix = {
     enable = true;
     settings = {
-      experimental-features = "nix-command flakes";
+      experimental-features = [
+        "nix-command"
+        "flakes"
+      ];
       auto-optimise-store = true;
       download-buffer-size = 536870912;
       min-free = 21474836480;
