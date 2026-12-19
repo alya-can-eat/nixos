@@ -8,6 +8,8 @@
 
 
   services.flatpak = {
+    alwaysRunOnActivation = true; # GL extension has to follow the GPU driver version, otherwise very bad performance.
+    runWithoutGui = true;
     remotes = {
       flathub = "https://flathub.org/repo/flathub.flatpakrepo";
     };
@@ -74,4 +76,7 @@
     ];
   };
 
+
+  # the module defines this timer but never enables it
+  systemd.user.timers.manage-flatpaks-auto.Install.WantedBy = [ "timers.target" ];
 }
