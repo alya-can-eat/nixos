@@ -8,6 +8,9 @@
       enable = true;
       dns = "none"; # Manually set DNS nameservers instead.
       wifi.powersave = true;
+      plugins = with pkgs; [
+        networkmanager-openconnect
+      ];
     };
     ### manual DNS nameservers ###
     # useDHCP = false;
@@ -27,4 +30,8 @@
   };
 
   systemd.services.NetworkManager-wait-online.enable = false;
+
+  environment.systemPackages = with pkgs; [
+    openconnect
+  ];
 }
