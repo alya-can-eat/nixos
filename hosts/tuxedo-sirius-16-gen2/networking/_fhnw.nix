@@ -29,6 +29,23 @@
           ipv4.method = "auto";
           ipv6.method = "auto";
         };
+
+        fhnw-vpn = {
+          connection = {
+            id = "FHNW VPN";
+            type = "vpn";
+            autoconnect = false;
+          };
+          vpn = {
+            service-type = "org.freedesktop.NetworkManager.openconnect";
+            gateway = "vpn.fhnw.ch";
+            protocol = "anyconnect";
+            useragent = "AnyConnect";
+            cookie-flags = 2;
+            gateway-flags = 2;
+            gwcert-flags = 2;
+          };
+        };
       };
     };
   };

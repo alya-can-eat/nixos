@@ -5,7 +5,7 @@
 {
   imports = [
     ./_partitions.nix
-    ./networking/_eduroam.nix
+    ./networking/_fhnw.nix
     ./specialisations/_passthrough.nix
   ];
 
