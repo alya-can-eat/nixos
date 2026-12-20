@@ -275,6 +275,26 @@ window-rule {
 }
 
 
+// winboat Remote Marker Window
+window-rule {
+    match app-id="^winboat" title="^RemoteApp Marker Window$"
+    open-floating true
+    default-floating-position x=0 y=0 relative-to="bottom-right"
+    open-focused false
+    opacity 0.0
+    border {
+        off
+    }
+    focus-ring {
+        off
+    }
+    shadow {
+        off
+    }
+}
+
+
+
 binds {
     Mod+F1 allow-inhibiting=false { show-hotkey-overlay; }
     Mod+T allow-inhibiting=false hotkey-overlay-title="Open a Terminal" { spawn "alacritty"; }
