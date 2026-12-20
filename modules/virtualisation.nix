@@ -19,12 +19,13 @@
     };
     spiceUSBRedirection.enable = true;
     docker = {
-      enable = false; # Using rootless docker instead
+#      enable = false; # Using rootless docker instead
+      enable = true;
       storageDriver = "btrfs";
-      rootless = {
-        enable = true;
-        setSocketVariable = true;
-      };
+#      rootless = {
+#        enable = true;
+#        setSocketVariable = true;
+#      };
     };
     waydroid.enable = true;
   };
