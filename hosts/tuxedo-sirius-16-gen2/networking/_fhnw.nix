@@ -44,6 +44,10 @@
             cookie-flags = 2;
             gateway-flags = 2;
             gwcert-flags = 2;
+            xmlconfig-flags = 0;
+            lasthost-flags = 0;
+            autoconnect-flags = 0;
+            certsigs-flags = 0;
           };
         };
       };
