@@ -231,22 +231,6 @@ window-rule {
 // doublecmd startup popup
 window-rule {
     match app-id="doublecmd" title="^doublecmd$"
-    open-floating true
-    open-focused false
-    opacity 0.0
-    border {
-        off
-    }
-    focus-ring {
-        off
-    }
-    shadow {
-        off
-    }
-}
-
-// doublecmd startup popup that has other title on serverpc for some reason????
-window-rule {
     match app-id="doublecmd" title="^Double Commander$"
     open-floating true
     open-focused false
@@ -262,14 +246,9 @@ window-rule {
     }
 }
 
-// honkers railway launcher
+// open floating
 window-rule {
     match app-id="The Honkers Railway Launcher" title="^The Honkers Railway Launcher$"
-    open-floating true
-}
-
-// an anime game launcher
-window-rule {
     match app-id="An Anime Game Launcher" title="^An Anime Game Launcher$"
     open-floating true
 }
@@ -278,6 +257,7 @@ window-rule {
 // winboat Remote Marker Window
 window-rule {
     match app-id="^winboat" title="^RemoteApp Marker Window$"
+    match app-id="^winboat" title="^$"
     open-floating true
     default-floating-position x=0 y=0 relative-to="bottom-right"
     open-focused false
