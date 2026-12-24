@@ -20,6 +20,11 @@
           serial = "/dev/serial/by-id/usb-1a86_USB_Serial-if00-port0";
           enableKlipperFlash = false;
         };
+        fly_adxl345 = {
+          enable = true;
+          configFile = klipper/klipper-firmware_fly-adxl345.cfg;
+          enableKlipperFlash = false;
+        };
       };
     };
 
@@ -71,7 +76,7 @@
       restartIfChanged = false;
     };
     
-    klipper-firmware-copy = {
+    klipper-mcu-firmware-copy = {
       wantedBy = [ "multi-user.target" ];
       unitConfig.RequiresMountsFor = "/data";
       serviceConfig.Type = "oneshot";
@@ -79,6 +84,16 @@
         install -D -m 0644 -o moonraker -g moonraker \
           ${config.services.klipper.firmwares.mcu.package}/klipper.bin \
           /data/moonraker/firmware/klipper.bin
+      '';
+    };
+    klipper-flyadxl345-firmware-copy = {
+      wantedBy = [ "multi-user.target" ];
+      unitConfig.RequiresMountsFor = "/data";
+      serviceConfig.Type = "oneshot";
+      script = ''
+        install -D -m 0644 -o moonraker -g moonraker \
+          ${config.services.klipper.firmwares.fly_adxl345.package}/klipper.uf2 \
+          /data/moonraker/firmware/fly-adxl345/klipper.uf2
       '';
     };
   };
